@@ -1,0 +1,2109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Blateroid//World Cup 2026 Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FIFA World Cup 2026
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:wc2026-match-1@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260611T120000
+DTEND;TZID=America/Los_Angeles:20260611T140000
+SUMMARY:Mexico 🇲🇽 vs South Africa 🇿🇦 - Group A
+DESCRIPTION:Match 1 of 104 - FIFA World Cup 2026 (Group A)\nVenue: Estadio 
+ Azteca, Mexico City\n\nHow to watch in the US (3 options, incl. Spanish-la
+ nguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also str
+ eams via the FOX Sports app or the FOX One streaming service: https://www.
+ fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over
+ -the-air + cable) - NBCUniversal's Spanish-language home of the tournament
+ , also streams via the Telemundo app\n3) Peacock (Spanish) - streams every
+  match of the tournament live with Telemundo's Spanish-language commentary
+ : https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via F
+ ubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kick
+ off times reflect the official schedule published after the Dec. 2025 draw
+  - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-2@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260611T190000
+DTEND;TZID=America/Los_Angeles:20260611T210000
+SUMMARY:South Korea 🇰🇷 vs Czechia 🇨🇿 - Group A
+DESCRIPTION:Match 2 of 104 - FIFA World Cup 2026 (Group A)\nVenue: Estadio 
+ Akron, Guadalajara\n\nHow to watch in the US (3 options, incl. Spanish-lan
+ guage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stre
+ ams via the FOX Sports app or the FOX One streaming service: https://www.f
+ ox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-
+ the-air + cable) - NBCUniversal's Spanish-language home of the tournament,
+  also streams via the Telemundo app\n3) Peacock (Spanish) - streams every 
+ match of the tournament live with Telemundo's Spanish-language commentary:
+  https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fu
+ bo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kicko
+ ff times reflect the official schedule published after the Dec. 2025 draw 
+ - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio Akron\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-3@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260612T120000
+DTEND;TZID=America/Los_Angeles:20260612T140000
+SUMMARY:Canada 🇨🇦 vs Bosnia and Herzegovina 🇧🇦 - Group B
+DESCRIPTION:Match 3 of 104 - FIFA World Cup 2026 (Group B)\nVenue: BMO Fiel
+ d, Toronto\n\nHow to watch in the US (3 options, incl. Spanish-language co
+ verage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams via 
+ the FOX Sports app or the FOX One streaming service: https://www.fox.com/s
+ occer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-air 
+ + cable) - NBCUniversal's Spanish-language home of the tournament, also st
+ reams via the Telemundo app\n3) Peacock (Spanish) - streams every match of
+  the tournament live with Telemundo's Spanish-language commentary: https:/
+ /www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, YouT
+ ube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff times
+  reflect the official schedule published after the Dec. 2025 draw - double
+  check FIFA.com closer to matchday in case of changes.
+LOCATION:BMO Field\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-4@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260612T180000
+DTEND;TZID=America/Los_Angeles:20260612T200000
+SUMMARY:United States 🇺🇸 vs Paraguay 🇵🇾 - Group D
+DESCRIPTION:Match 4 of 104 - FIFA World Cup 2026 (Group D)\nVenue: SoFi Sta
+ dium, Inglewood\n\nHow to watch in the US (3 options, incl. Spanish-langua
+ ge coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams
+  via the FOX Sports app or the FOX One streaming service: https://www.fox.
+ com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the
+ -air + cable) - NBCUniversal's Spanish-language home of the tournament, al
+ so streams via the Telemundo app\n3) Peacock (Spanish) - streams every mat
+ ch of the tournament live with Telemundo's Spanish-language commentary: ht
+ tps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo,
+  YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff 
+ times reflect the official schedule published after the Dec. 2025 draw - d
+ ouble check FIFA.com closer to matchday in case of changes.
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-5@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260613T120000
+DTEND;TZID=America/Los_Angeles:20260613T140000
+SUMMARY:Qatar 🇶🇦 vs Switzerland 🇨🇭 - Group B
+DESCRIPTION:Match 5 of 104 - FIFA World Cup 2026 (Group B)\nVenue: Levi's S
+ tadium, Santa Clara\n\nHow to watch in the US (3 options, incl. Spanish-la
+ nguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also str
+ eams via the FOX Sports app or the FOX One streaming service: https://www.
+ fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over
+ -the-air + cable) - NBCUniversal's Spanish-language home of the tournament
+ , also streams via the Telemundo app\n3) Peacock (Spanish) - streams every
+  match of the tournament live with Telemundo's Spanish-language commentary
+ : https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via F
+ ubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kick
+ off times reflect the official schedule published after the Dec. 2025 draw
+  - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Levi's Stadium\, Santa Clara
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-6@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260613T150000
+DTEND;TZID=America/Los_Angeles:20260613T170000
+SUMMARY:Brazil 🇧🇷 vs Morocco 🇲🇦 - Group C
+DESCRIPTION:Match 6 of 104 - FIFA World Cup 2026 (Group C)\nVenue: MetLife 
+ Stadium, East Rutherford\n\nHow to watch in the US (3 options, incl. Spani
+ sh-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - als
+ o streams via the FOX Sports app or the FOX One streaming service: https:/
+ /www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free
+  over-the-air + cable) - NBCUniversal's Spanish-language home of the tourn
+ ament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams 
+ every match of the tournament live with Telemundo's Spanish-language comme
+ ntary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available 
+ via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote:
+  kickoff times reflect the official schedule published after the Dec. 2025
+  draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-7@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260613T180000
+DTEND;TZID=America/Los_Angeles:20260613T200000
+SUMMARY:Haiti 🇭🇹 vs Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 - Group C
+DESCRIPTION:Match 7 of 104 - FIFA World Cup 2026 (Group C)\nVenue: Gillette
+  Stadium, Foxborough\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-8@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260613T210000
+DTEND;TZID=America/Los_Angeles:20260613T230000
+SUMMARY:Australia 🇦🇺 vs Türkiye 🇹🇷 - Group D
+DESCRIPTION:Match 8 of 104 - FIFA World Cup 2026 (Group D)\nVenue: BC Place
+ , Vancouver\n\nHow to watch in the US (3 options, incl. Spanish-language c
+ overage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams via
+  the FOX Sports app or the FOX One streaming service: https://www.fox.com/
+ soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-air
+  + cable) - NBCUniversal's Spanish-language home of the tournament, also s
+ treams via the Telemundo app\n3) Peacock (Spanish) - streams every match o
+ f the tournament live with Telemundo's Spanish-language commentary: https:
+ //www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, You
+ Tube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff time
+ s reflect the official schedule published after the Dec. 2025 draw - doubl
+ e check FIFA.com closer to matchday in case of changes.
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-11@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260614T100000
+DTEND;TZID=America/Los_Angeles:20260614T120000
+SUMMARY:Germany 🇩🇪 vs Curaçao 🇨🇼 - Group E
+DESCRIPTION:Match 11 of 104 - FIFA World Cup 2026 (Group E)\nVenue: NRG Sta
+ dium, Houston\n\nHow to watch in the US (3 options, incl. Spanish-language
+  coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams v
+ ia the FOX Sports app or the FOX One streaming service: https://www.fox.co
+ m/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-a
+ ir + cable) - NBCUniversal's Spanish-language home of the tournament, also
+  streams via the Telemundo app\n3) Peacock (Spanish) - streams every match
+  of the tournament live with Telemundo's Spanish-language commentary: http
+ s://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Y
+ ouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff ti
+ mes reflect the official schedule published after the Dec. 2025 draw - dou
+ ble check FIFA.com closer to matchday in case of changes.
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-21@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260614T130000
+DTEND;TZID=America/Los_Angeles:20260614T150000
+SUMMARY:Netherlands 🇳🇱 vs Japan 🇯🇵 - Group F
+DESCRIPTION:Match 21 of 104 - FIFA World Cup 2026 (Group F)\nVenue: AT&T St
+ adium, Arlington\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-12@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260614T160000
+DTEND;TZID=America/Los_Angeles:20260614T180000
+SUMMARY:Ivory Coast 🇨🇮 vs Ecuador 🇪🇨 - Group E
+DESCRIPTION:Match 12 of 104 - FIFA World Cup 2026 (Group E)\nVenue: Lincoln
+  Financial Field, Philadelphia\n\nHow to watch in the US (3 options, incl.
+  Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable)
+  - also streams via the FOX Sports app or the FOX One streaming service: h
+ ttps://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish
+ , free over-the-air + cable) - NBCUniversal's Spanish-language home of the
+  tournament, also streams via the Telemundo app\n3) Peacock (Spanish) - st
+ reams every match of the tournament live with Telemundo's Spanish-language
+  commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also avai
+ lable via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\
+ nNote: kickoff times reflect the official schedule published after the Dec
+ . 2025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-22@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260614T190000
+DTEND;TZID=America/Los_Angeles:20260614T210000
+SUMMARY:Sweden 🇸🇪 vs Tunisia 🇹🇳 - Group F
+DESCRIPTION:Match 22 of 104 - FIFA World Cup 2026 (Group F)\nVenue: Estadio
+  BBVA, Monterrey\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio BBVA\, Monterrey
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-25@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260615T100000
+DTEND;TZID=America/Los_Angeles:20260615T120000
+SUMMARY:Spain 🇪🇸 vs Cape Verde 🇨🇻 - Group H
+DESCRIPTION:Match 25 of 104 - FIFA World Cup 2026 (Group H)\nVenue: Mercede
+ s-Benz Stadium, Atlanta\n\nHow to watch in the US (3 options, incl. Spanis
+ h-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also
+  streams via the FOX Sports app or the FOX One streaming service: https://
+ www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free 
+ over-the-air + cable) - NBCUniversal's Spanish-language home of the tourna
+ ment, also streams via the Telemundo app\n3) Peacock (Spanish) - streams e
+ very match of the tournament live with Telemundo's Spanish-language commen
+ tary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available v
+ ia Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: 
+ kickoff times reflect the official schedule published after the Dec. 2025 
+ draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-27@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260615T150000
+DTEND;TZID=America/Los_Angeles:20260615T170000
+SUMMARY:Belgium 🇧🇪 vs Egypt 🇪🇬 - Group G
+DESCRIPTION:Match 27 of 104 - FIFA World Cup 2026 (Group G)\nVenue: Lumen F
+ ield, Seattle\n\nHow to watch in the US (3 options, incl. Spanish-language
+  coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams v
+ ia the FOX Sports app or the FOX One streaming service: https://www.fox.co
+ m/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-a
+ ir + cable) - NBCUniversal's Spanish-language home of the tournament, also
+  streams via the Telemundo app\n3) Peacock (Spanish) - streams every match
+  of the tournament live with Telemundo's Spanish-language commentary: http
+ s://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Y
+ ouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff ti
+ mes reflect the official schedule published after the Dec. 2025 draw - dou
+ ble check FIFA.com closer to matchday in case of changes.
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-26@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260615T150000
+DTEND;TZID=America/Los_Angeles:20260615T170000
+SUMMARY:Saudi Arabia 🇸🇦 vs Uruguay 🇺🇾 - Group H
+DESCRIPTION:Match 26 of 104 - FIFA World Cup 2026 (Group H)\nVenue: Hard Ro
+ ck Stadium, Miami Gardens\n\nHow to watch in the US (3 options, incl. Span
+ ish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - al
+ so streams via the FOX Sports app or the FOX One streaming service: https:
+ //www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, fre
+ e over-the-air + cable) - NBCUniversal's Spanish-language home of the tour
+ nament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams
+  every match of the tournament live with Telemundo's Spanish-language comm
+ entary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available
+  via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote
+ : kickoff times reflect the official schedule published after the Dec. 202
+ 5 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-29@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260615T210000
+DTEND;TZID=America/Los_Angeles:20260615T230000
+SUMMARY:Iran 🇮🇷 vs New Zealand 🇳🇿 - Group G
+DESCRIPTION:Match 29 of 104 - FIFA World Cup 2026 (Group G)\nVenue: SoFi St
+ adium, Inglewood\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-28@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260616T120000
+DTEND;TZID=America/Los_Angeles:20260616T140000
+SUMMARY:France 🇫🇷 vs Senegal 🇸🇳 - Group I
+DESCRIPTION:Match 28 of 104 - FIFA World Cup 2026 (Group I)\nVenue: MetLife
+  Stadium, East Rutherford\n\nHow to watch in the US (3 options, incl. Span
+ ish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - al
+ so streams via the FOX Sports app or the FOX One streaming service: https:
+ //www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, fre
+ e over-the-air + cable) - NBCUniversal's Spanish-language home of the tour
+ nament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams
+  every match of the tournament live with Telemundo's Spanish-language comm
+ entary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available
+  via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote
+ : kickoff times reflect the official schedule published after the Dec. 202
+ 5 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-30@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260616T150000
+DTEND;TZID=America/Los_Angeles:20260616T170000
+SUMMARY:Iraq 🇮🇶 vs Norway 🇳🇴 - Group I
+DESCRIPTION:Match 30 of 104 - FIFA World Cup 2026 (Group I)\nVenue: Gillett
+ e Stadium, Foxborough\n\nHow to watch in the US (3 options, incl. Spanish-
+ language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also s
+ treams via the FOX Sports app or the FOX One streaming service: https://ww
+ w.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ov
+ er-the-air + cable) - NBCUniversal's Spanish-language home of the tourname
+ nt, also streams via the Telemundo app\n3) Peacock (Spanish) - streams eve
+ ry match of the tournament live with Telemundo's Spanish-language commenta
+ ry: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via
+  Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: ki
+ ckoff times reflect the official schedule published after the Dec. 2025 dr
+ aw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-31@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260616T180000
+DTEND;TZID=America/Los_Angeles:20260616T200000
+SUMMARY:Argentina 🇦🇷 vs Algeria 🇩🇿 - Group J
+DESCRIPTION:Match 31 of 104 - FIFA World Cup 2026 (Group J)\nVenue: Arrowhe
+ ad Stadium, Kansas City\n\nHow to watch in the US (3 options, incl. Spanis
+ h-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also
+  streams via the FOX Sports app or the FOX One streaming service: https://
+ www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free 
+ over-the-air + cable) - NBCUniversal's Spanish-language home of the tourna
+ ment, also streams via the Telemundo app\n3) Peacock (Spanish) - streams e
+ very match of the tournament live with Telemundo's Spanish-language commen
+ tary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available v
+ ia Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: 
+ kickoff times reflect the official schedule published after the Dec. 2025 
+ draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-32@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260616T210000
+DTEND;TZID=America/Los_Angeles:20260616T230000
+SUMMARY:Austria 🇦🇹 vs Jordan 🇯🇴 - Group J
+DESCRIPTION:Match 32 of 104 - FIFA World Cup 2026 (Group J)\nVenue: Levi's 
+ Stadium, Santa Clara\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Levi's Stadium\, Santa Clara
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-53@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260617T100000
+DTEND;TZID=America/Los_Angeles:20260617T120000
+SUMMARY:Portugal 🇵🇹 vs DR Congo 🇨🇩 - Group K
+DESCRIPTION:Match 53 of 104 - FIFA World Cup 2026 (Group K)\nVenue: NRG Sta
+ dium, Houston\n\nHow to watch in the US (3 options, incl. Spanish-language
+  coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams v
+ ia the FOX Sports app or the FOX One streaming service: https://www.fox.co
+ m/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-a
+ ir + cable) - NBCUniversal's Spanish-language home of the tournament, also
+  streams via the Telemundo app\n3) Peacock (Spanish) - streams every match
+  of the tournament live with Telemundo's Spanish-language commentary: http
+ s://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Y
+ ouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff ti
+ mes reflect the official schedule published after the Dec. 2025 draw - dou
+ ble check FIFA.com closer to matchday in case of changes.
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-67@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260617T130000
+DTEND;TZID=America/Los_Angeles:20260617T150000
+SUMMARY:England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Croatia 🇭🇷 - Group L
+DESCRIPTION:Match 67 of 104 - FIFA World Cup 2026 (Group L)\nVenue: AT&T St
+ adium, Arlington\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-68@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260617T160000
+DTEND;TZID=America/Los_Angeles:20260617T180000
+SUMMARY:Ghana 🇬🇭 vs Panama 🇵🇦 - Group L
+DESCRIPTION:Match 68 of 104 - FIFA World Cup 2026 (Group L)\nVenue: BMO Fie
+ ld, Toronto\n\nHow to watch in the US (3 options, incl. Spanish-language c
+ overage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams via
+  the FOX Sports app or the FOX One streaming service: https://www.fox.com/
+ soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-air
+  + cable) - NBCUniversal's Spanish-language home of the tournament, also s
+ treams via the Telemundo app\n3) Peacock (Spanish) - streams every match o
+ f the tournament live with Telemundo's Spanish-language commentary: https:
+ //www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, You
+ Tube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff time
+ s reflect the official schedule published after the Dec. 2025 draw - doubl
+ e check FIFA.com closer to matchday in case of changes.
+LOCATION:BMO Field\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-54@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260617T190000
+DTEND;TZID=America/Los_Angeles:20260617T210000
+SUMMARY:Uzbekistan 🇺🇿 vs Colombia 🇨🇴 - Group K
+DESCRIPTION:Match 54 of 104 - FIFA World Cup 2026 (Group K)\nVenue: Estadio
+  Azteca, Mexico City\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-9@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260618T090000
+DTEND;TZID=America/Los_Angeles:20260618T110000
+SUMMARY:Czechia 🇨🇿 vs South Africa 🇿🇦 - Group A
+DESCRIPTION:Match 9 of 104 - FIFA World Cup 2026 (Group A)\nVenue: Mercedes
+ -Benz Stadium, Atlanta\n\nHow to watch in the US (3 options, incl. Spanish
+ -language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also 
+ streams via the FOX Sports app or the FOX One streaming service: https://w
+ ww.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free o
+ ver-the-air + cable) - NBCUniversal's Spanish-language home of the tournam
+ ent, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ev
+ ery match of the tournament live with Telemundo's Spanish-language comment
+ ary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available vi
+ a Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: k
+ ickoff times reflect the official schedule published after the Dec. 2025 d
+ raw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-13@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260618T120000
+DTEND;TZID=America/Los_Angeles:20260618T140000
+SUMMARY:Switzerland 🇨🇭 vs Bosnia and Herzegovina 🇧🇦 - Group B
+DESCRIPTION:Match 13 of 104 - FIFA World Cup 2026 (Group B)\nVenue: SoFi St
+ adium, Inglewood\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-14@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260618T150000
+DTEND;TZID=America/Los_Angeles:20260618T170000
+SUMMARY:Canada 🇨🇦 vs Qatar 🇶🇦 - Group B
+DESCRIPTION:Match 14 of 104 - FIFA World Cup 2026 (Group B)\nVenue: BC Plac
+ e, Vancouver\n\nHow to watch in the US (3 options, incl. Spanish-language 
+ coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams vi
+ a the FOX Sports app or the FOX One streaming service: https://www.fox.com
+ /soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-ai
+ r + cable) - NBCUniversal's Spanish-language home of the tournament, also 
+ streams via the Telemundo app\n3) Peacock (Spanish) - streams every match 
+ of the tournament live with Telemundo's Spanish-language commentary: https
+ ://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Yo
+ uTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff tim
+ es reflect the official schedule published after the Dec. 2025 draw - doub
+ le check FIFA.com closer to matchday in case of changes.
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-10@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260618T180000
+DTEND;TZID=America/Los_Angeles:20260618T200000
+SUMMARY:Mexico 🇲🇽 vs South Korea 🇰🇷 - Group A
+DESCRIPTION:Match 10 of 104 - FIFA World Cup 2026 (Group A)\nVenue: Estadio
+  Akron, Guadalajara\n\nHow to watch in the US (3 options, incl. Spanish-la
+ nguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also str
+ eams via the FOX Sports app or the FOX One streaming service: https://www.
+ fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over
+ -the-air + cable) - NBCUniversal's Spanish-language home of the tournament
+ , also streams via the Telemundo app\n3) Peacock (Spanish) - streams every
+  match of the tournament live with Telemundo's Spanish-language commentary
+ : https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via F
+ ubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kick
+ off times reflect the official schedule published after the Dec. 2025 draw
+  - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio Akron\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-17@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260619T120000
+DTEND;TZID=America/Los_Angeles:20260619T140000
+SUMMARY:United States 🇺🇸 vs Australia 🇦🇺 - Group D
+DESCRIPTION:Match 17 of 104 - FIFA World Cup 2026 (Group D)\nVenue: Lumen F
+ ield, Seattle\n\nHow to watch in the US (3 options, incl. Spanish-language
+  coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams v
+ ia the FOX Sports app or the FOX One streaming service: https://www.fox.co
+ m/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-a
+ ir + cable) - NBCUniversal's Spanish-language home of the tournament, also
+  streams via the Telemundo app\n3) Peacock (Spanish) - streams every match
+  of the tournament live with Telemundo's Spanish-language commentary: http
+ s://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Y
+ ouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff ti
+ mes reflect the official schedule published after the Dec. 2025 draw - dou
+ ble check FIFA.com closer to matchday in case of changes.
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-15@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260619T150000
+DTEND;TZID=America/Los_Angeles:20260619T170000
+SUMMARY:Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Morocco 🇲🇦 - Group C
+DESCRIPTION:Match 15 of 104 - FIFA World Cup 2026 (Group C)\nVenue: Gillett
+ e Stadium, Foxborough\n\nHow to watch in the US (3 options, incl. Spanish-
+ language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also s
+ treams via the FOX Sports app or the FOX One streaming service: https://ww
+ w.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ov
+ er-the-air + cable) - NBCUniversal's Spanish-language home of the tourname
+ nt, also streams via the Telemundo app\n3) Peacock (Spanish) - streams eve
+ ry match of the tournament live with Telemundo's Spanish-language commenta
+ ry: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via
+  Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: ki
+ ckoff times reflect the official schedule published after the Dec. 2025 dr
+ aw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-16@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260619T173000
+DTEND;TZID=America/Los_Angeles:20260619T193000
+SUMMARY:Brazil 🇧🇷 vs Haiti 🇭🇹 - Group C
+DESCRIPTION:Match 16 of 104 - FIFA World Cup 2026 (Group C)\nVenue: Lincoln
+  Financial Field, Philadelphia\n\nHow to watch in the US (3 options, incl.
+  Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable)
+  - also streams via the FOX Sports app or the FOX One streaming service: h
+ ttps://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish
+ , free over-the-air + cable) - NBCUniversal's Spanish-language home of the
+  tournament, also streams via the Telemundo app\n3) Peacock (Spanish) - st
+ reams every match of the tournament live with Telemundo's Spanish-language
+  commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also avai
+ lable via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\
+ nNote: kickoff times reflect the official schedule published after the Dec
+ . 2025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-18@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260619T210000
+DTEND;TZID=America/Los_Angeles:20260619T230000
+SUMMARY:Türkiye 🇹🇷 vs Paraguay 🇵🇾 - Group D
+DESCRIPTION:Match 18 of 104 - FIFA World Cup 2026 (Group D)\nVenue: Levi's 
+ Stadium, Santa Clara\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Levi's Stadium\, Santa Clara
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-23@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260620T100000
+DTEND;TZID=America/Los_Angeles:20260620T120000
+SUMMARY:Netherlands 🇳🇱 vs Sweden 🇸🇪 - Group F
+DESCRIPTION:Match 23 of 104 - FIFA World Cup 2026 (Group F)\nVenue: NRG Sta
+ dium, Houston\n\nHow to watch in the US (3 options, incl. Spanish-language
+  coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams v
+ ia the FOX Sports app or the FOX One streaming service: https://www.fox.co
+ m/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-a
+ ir + cable) - NBCUniversal's Spanish-language home of the tournament, also
+  streams via the Telemundo app\n3) Peacock (Spanish) - streams every match
+  of the tournament live with Telemundo's Spanish-language commentary: http
+ s://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Y
+ ouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff ti
+ mes reflect the official schedule published after the Dec. 2025 draw - dou
+ ble check FIFA.com closer to matchday in case of changes.
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-19@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260620T130000
+DTEND;TZID=America/Los_Angeles:20260620T150000
+SUMMARY:Germany 🇩🇪 vs Ivory Coast 🇨🇮 - Group E
+DESCRIPTION:Match 19 of 104 - FIFA World Cup 2026 (Group E)\nVenue: BMO Fie
+ ld, Toronto\n\nHow to watch in the US (3 options, incl. Spanish-language c
+ overage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams via
+  the FOX Sports app or the FOX One streaming service: https://www.fox.com/
+ soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-air
+  + cable) - NBCUniversal's Spanish-language home of the tournament, also s
+ treams via the Telemundo app\n3) Peacock (Spanish) - streams every match o
+ f the tournament live with Telemundo's Spanish-language commentary: https:
+ //www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, You
+ Tube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff time
+ s reflect the official schedule published after the Dec. 2025 draw - doubl
+ e check FIFA.com closer to matchday in case of changes.
+LOCATION:BMO Field\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-20@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260620T170000
+DTEND;TZID=America/Los_Angeles:20260620T190000
+SUMMARY:Ecuador 🇪🇨 vs Curaçao 🇨🇼 - Group E
+DESCRIPTION:Match 20 of 104 - FIFA World Cup 2026 (Group E)\nVenue: Arrowhe
+ ad Stadium, Kansas City\n\nHow to watch in the US (3 options, incl. Spanis
+ h-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also
+  streams via the FOX Sports app or the FOX One streaming service: https://
+ www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free 
+ over-the-air + cable) - NBCUniversal's Spanish-language home of the tourna
+ ment, also streams via the Telemundo app\n3) Peacock (Spanish) - streams e
+ very match of the tournament live with Telemundo's Spanish-language commen
+ tary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available v
+ ia Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: 
+ kickoff times reflect the official schedule published after the Dec. 2025 
+ draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-24@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260620T210000
+DTEND;TZID=America/Los_Angeles:20260620T230000
+SUMMARY:Tunisia 🇹🇳 vs Japan 🇯🇵 - Group F
+DESCRIPTION:Match 24 of 104 - FIFA World Cup 2026 (Group F)\nVenue: Estadio
+  BBVA, Monterrey\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio BBVA\, Monterrey
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-45@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260621T090000
+DTEND;TZID=America/Los_Angeles:20260621T110000
+SUMMARY:Spain 🇪🇸 vs Saudi Arabia 🇸🇦 - Group H
+DESCRIPTION:Match 45 of 104 - FIFA World Cup 2026 (Group H)\nVenue: Mercede
+ s-Benz Stadium, Atlanta\n\nHow to watch in the US (3 options, incl. Spanis
+ h-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also
+  streams via the FOX Sports app or the FOX One streaming service: https://
+ www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free 
+ over-the-air + cable) - NBCUniversal's Spanish-language home of the tourna
+ ment, also streams via the Telemundo app\n3) Peacock (Spanish) - streams e
+ very match of the tournament live with Telemundo's Spanish-language commen
+ tary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available v
+ ia Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: 
+ kickoff times reflect the official schedule published after the Dec. 2025 
+ draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-47@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260621T120000
+DTEND;TZID=America/Los_Angeles:20260621T140000
+SUMMARY:Belgium 🇧🇪 vs Iran 🇮🇷 - Group G
+DESCRIPTION:Match 47 of 104 - FIFA World Cup 2026 (Group G)\nVenue: SoFi St
+ adium, Inglewood\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-46@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260621T150000
+DTEND;TZID=America/Los_Angeles:20260621T170000
+SUMMARY:Uruguay 🇺🇾 vs Cape Verde 🇨🇻 - Group H
+DESCRIPTION:Match 46 of 104 - FIFA World Cup 2026 (Group H)\nVenue: Hard Ro
+ ck Stadium, Miami Gardens\n\nHow to watch in the US (3 options, incl. Span
+ ish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - al
+ so streams via the FOX Sports app or the FOX One streaming service: https:
+ //www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, fre
+ e over-the-air + cable) - NBCUniversal's Spanish-language home of the tour
+ nament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams
+  every match of the tournament live with Telemundo's Spanish-language comm
+ entary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available
+  via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote
+ : kickoff times reflect the official schedule published after the Dec. 202
+ 5 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-48@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260621T180000
+DTEND;TZID=America/Los_Angeles:20260621T200000
+SUMMARY:New Zealand 🇳🇿 vs Egypt 🇪🇬 - Group G
+DESCRIPTION:Match 48 of 104 - FIFA World Cup 2026 (Group G)\nVenue: BC Plac
+ e, Vancouver\n\nHow to watch in the US (3 options, incl. Spanish-language 
+ coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams vi
+ a the FOX Sports app or the FOX One streaming service: https://www.fox.com
+ /soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-ai
+ r + cable) - NBCUniversal's Spanish-language home of the tournament, also 
+ streams via the Telemundo app\n3) Peacock (Spanish) - streams every match 
+ of the tournament live with Telemundo's Spanish-language commentary: https
+ ://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Yo
+ uTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff tim
+ es reflect the official schedule published after the Dec. 2025 draw - doub
+ le check FIFA.com closer to matchday in case of changes.
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-51@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260622T100000
+DTEND;TZID=America/Los_Angeles:20260622T120000
+SUMMARY:Argentina 🇦🇷 vs Austria 🇦🇹 - Group J
+DESCRIPTION:Match 51 of 104 - FIFA World Cup 2026 (Group J)\nVenue: AT&T St
+ adium, Arlington\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-49@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260622T140000
+DTEND;TZID=America/Los_Angeles:20260622T160000
+SUMMARY:France 🇫🇷 vs Iraq 🇮🇶 - Group I
+DESCRIPTION:Match 49 of 104 - FIFA World Cup 2026 (Group I)\nVenue: Lincoln
+  Financial Field, Philadelphia\n\nHow to watch in the US (3 options, incl.
+  Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable)
+  - also streams via the FOX Sports app or the FOX One streaming service: h
+ ttps://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish
+ , free over-the-air + cable) - NBCUniversal's Spanish-language home of the
+  tournament, also streams via the Telemundo app\n3) Peacock (Spanish) - st
+ reams every match of the tournament live with Telemundo's Spanish-language
+  commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also avai
+ lable via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\
+ nNote: kickoff times reflect the official schedule published after the Dec
+ . 2025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-50@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260622T170000
+DTEND;TZID=America/Los_Angeles:20260622T190000
+SUMMARY:Norway 🇳🇴 vs Senegal 🇸🇳 - Group I
+DESCRIPTION:Match 50 of 104 - FIFA World Cup 2026 (Group I)\nVenue: MetLife
+  Stadium, East Rutherford\n\nHow to watch in the US (3 options, incl. Span
+ ish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - al
+ so streams via the FOX Sports app or the FOX One streaming service: https:
+ //www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, fre
+ e over-the-air + cable) - NBCUniversal's Spanish-language home of the tour
+ nament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams
+  every match of the tournament live with Telemundo's Spanish-language comm
+ entary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available
+  via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote
+ : kickoff times reflect the official schedule published after the Dec. 202
+ 5 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-52@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260622T200000
+DTEND;TZID=America/Los_Angeles:20260622T220000
+SUMMARY:Jordan 🇯🇴 vs Algeria 🇩🇿 - Group J
+DESCRIPTION:Match 52 of 104 - FIFA World Cup 2026 (Group J)\nVenue: Levi's 
+ Stadium, Santa Clara\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Levi's Stadium\, Santa Clara
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-61@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260623T100000
+DTEND;TZID=America/Los_Angeles:20260623T120000
+SUMMARY:Portugal 🇵🇹 vs Uzbekistan 🇺🇿 - Group K
+DESCRIPTION:Match 61 of 104 - FIFA World Cup 2026 (Group K)\nVenue: NRG Sta
+ dium, Houston\n\nHow to watch in the US (3 options, incl. Spanish-language
+  coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams v
+ ia the FOX Sports app or the FOX One streaming service: https://www.fox.co
+ m/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-a
+ ir + cable) - NBCUniversal's Spanish-language home of the tournament, also
+  streams via the Telemundo app\n3) Peacock (Spanish) - streams every match
+  of the tournament live with Telemundo's Spanish-language commentary: http
+ s://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Y
+ ouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff ti
+ mes reflect the official schedule published after the Dec. 2025 draw - dou
+ ble check FIFA.com closer to matchday in case of changes.
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-69@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260623T130000
+DTEND;TZID=America/Los_Angeles:20260623T150000
+SUMMARY:England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Ghana 🇬🇭 - Group L
+DESCRIPTION:Match 69 of 104 - FIFA World Cup 2026 (Group L)\nVenue: Gillett
+ e Stadium, Foxborough\n\nHow to watch in the US (3 options, incl. Spanish-
+ language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also s
+ treams via the FOX Sports app or the FOX One streaming service: https://ww
+ w.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ov
+ er-the-air + cable) - NBCUniversal's Spanish-language home of the tourname
+ nt, also streams via the Telemundo app\n3) Peacock (Spanish) - streams eve
+ ry match of the tournament live with Telemundo's Spanish-language commenta
+ ry: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via
+  Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: ki
+ ckoff times reflect the official schedule published after the Dec. 2025 dr
+ aw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-70@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260623T160000
+DTEND;TZID=America/Los_Angeles:20260623T180000
+SUMMARY:Panama 🇵🇦 vs Croatia 🇭🇷 - Group L
+DESCRIPTION:Match 70 of 104 - FIFA World Cup 2026 (Group L)\nVenue: BMO Fie
+ ld, Toronto\n\nHow to watch in the US (3 options, incl. Spanish-language c
+ overage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams via
+  the FOX Sports app or the FOX One streaming service: https://www.fox.com/
+ soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-air
+  + cable) - NBCUniversal's Spanish-language home of the tournament, also s
+ treams via the Telemundo app\n3) Peacock (Spanish) - streams every match o
+ f the tournament live with Telemundo's Spanish-language commentary: https:
+ //www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, You
+ Tube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff time
+ s reflect the official schedule published after the Dec. 2025 draw - doubl
+ e check FIFA.com closer to matchday in case of changes.
+LOCATION:BMO Field\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-62@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260623T190000
+DTEND;TZID=America/Los_Angeles:20260623T210000
+SUMMARY:Colombia 🇨🇴 vs DR Congo 🇨🇩 - Group K
+DESCRIPTION:Match 62 of 104 - FIFA World Cup 2026 (Group K)\nVenue: Estadio
+  Akron, Guadalajara\n\nHow to watch in the US (3 options, incl. Spanish-la
+ nguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also str
+ eams via the FOX Sports app or the FOX One streaming service: https://www.
+ fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over
+ -the-air + cable) - NBCUniversal's Spanish-language home of the tournament
+ , also streams via the Telemundo app\n3) Peacock (Spanish) - streams every
+  match of the tournament live with Telemundo's Spanish-language commentary
+ : https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via F
+ ubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kick
+ off times reflect the official schedule published after the Dec. 2025 draw
+  - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio Akron\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-35@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260624T120000
+DTEND;TZID=America/Los_Angeles:20260624T140000
+SUMMARY:Switzerland 🇨🇭 vs Canada 🇨🇦 - Group B
+DESCRIPTION:Match 35 of 104 - FIFA World Cup 2026 (Group B)\nVenue: BC Plac
+ e, Vancouver\n\nHow to watch in the US (3 options, incl. Spanish-language 
+ coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams vi
+ a the FOX Sports app or the FOX One streaming service: https://www.fox.com
+ /soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-ai
+ r + cable) - NBCUniversal's Spanish-language home of the tournament, also 
+ streams via the Telemundo app\n3) Peacock (Spanish) - streams every match 
+ of the tournament live with Telemundo's Spanish-language commentary: https
+ ://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Yo
+ uTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff tim
+ es reflect the official schedule published after the Dec. 2025 draw - doub
+ le check FIFA.com closer to matchday in case of changes.
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-36@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260624T120000
+DTEND;TZID=America/Los_Angeles:20260624T140000
+SUMMARY:Bosnia and Herzegovina 🇧🇦 vs Qatar 🇶🇦 - Group B
+DESCRIPTION:Match 36 of 104 - FIFA World Cup 2026 (Group B)\nVenue: Lumen F
+ ield, Seattle\n\nHow to watch in the US (3 options, incl. Spanish-language
+  coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams v
+ ia the FOX Sports app or the FOX One streaming service: https://www.fox.co
+ m/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-a
+ ir + cable) - NBCUniversal's Spanish-language home of the tournament, also
+  streams via the Telemundo app\n3) Peacock (Spanish) - streams every match
+  of the tournament live with Telemundo's Spanish-language commentary: http
+ s://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Y
+ ouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff ti
+ mes reflect the official schedule published after the Dec. 2025 draw - dou
+ ble check FIFA.com closer to matchday in case of changes.
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-37@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260624T150000
+DTEND;TZID=America/Los_Angeles:20260624T170000
+SUMMARY:Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 vs Brazil 🇧🇷 - Group C
+DESCRIPTION:Match 37 of 104 - FIFA World Cup 2026 (Group C)\nVenue: Hard Ro
+ ck Stadium, Miami Gardens\n\nHow to watch in the US (3 options, incl. Span
+ ish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - al
+ so streams via the FOX Sports app or the FOX One streaming service: https:
+ //www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, fre
+ e over-the-air + cable) - NBCUniversal's Spanish-language home of the tour
+ nament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams
+  every match of the tournament live with Telemundo's Spanish-language comm
+ entary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available
+  via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote
+ : kickoff times reflect the official schedule published after the Dec. 202
+ 5 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-38@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260624T150000
+DTEND;TZID=America/Los_Angeles:20260624T170000
+SUMMARY:Morocco 🇲🇦 vs Haiti 🇭🇹 - Group C
+DESCRIPTION:Match 38 of 104 - FIFA World Cup 2026 (Group C)\nVenue: Mercede
+ s-Benz Stadium, Atlanta\n\nHow to watch in the US (3 options, incl. Spanis
+ h-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also
+  streams via the FOX Sports app or the FOX One streaming service: https://
+ www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free 
+ over-the-air + cable) - NBCUniversal's Spanish-language home of the tourna
+ ment, also streams via the Telemundo app\n3) Peacock (Spanish) - streams e
+ very match of the tournament live with Telemundo's Spanish-language commen
+ tary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available v
+ ia Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: 
+ kickoff times reflect the official schedule published after the Dec. 2025 
+ draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-33@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260624T180000
+DTEND;TZID=America/Los_Angeles:20260624T200000
+SUMMARY:Czechia 🇨🇿 vs Mexico 🇲🇽 - Group A
+DESCRIPTION:Match 33 of 104 - FIFA World Cup 2026 (Group A)\nVenue: Estadio
+  Azteca, Mexico City\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-34@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260624T180000
+DTEND;TZID=America/Los_Angeles:20260624T200000
+SUMMARY:South Africa 🇿🇦 vs South Korea 🇰🇷 - Group A
+DESCRIPTION:Match 34 of 104 - FIFA World Cup 2026 (Group A)\nVenue: Estadio
+  BBVA, Monterrey\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio BBVA\, Monterrey
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-41@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260625T130000
+DTEND;TZID=America/Los_Angeles:20260625T150000
+SUMMARY:Ecuador 🇪🇨 vs Germany 🇩🇪 - Group E
+DESCRIPTION:Match 41 of 104 - FIFA World Cup 2026 (Group E)\nVenue: MetLife
+  Stadium, East Rutherford\n\nHow to watch in the US (3 options, incl. Span
+ ish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - al
+ so streams via the FOX Sports app or the FOX One streaming service: https:
+ //www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, fre
+ e over-the-air + cable) - NBCUniversal's Spanish-language home of the tour
+ nament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams
+  every match of the tournament live with Telemundo's Spanish-language comm
+ entary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available
+  via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote
+ : kickoff times reflect the official schedule published after the Dec. 202
+ 5 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-42@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260625T130000
+DTEND;TZID=America/Los_Angeles:20260625T150000
+SUMMARY:Curaçao 🇨🇼 vs Ivory Coast 🇨🇮 - Group E
+DESCRIPTION:Match 42 of 104 - FIFA World Cup 2026 (Group E)\nVenue: Lincoln
+  Financial Field, Philadelphia\n\nHow to watch in the US (3 options, incl.
+  Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable)
+  - also streams via the FOX Sports app or the FOX One streaming service: h
+ ttps://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish
+ , free over-the-air + cable) - NBCUniversal's Spanish-language home of the
+  tournament, also streams via the Telemundo app\n3) Peacock (Spanish) - st
+ reams every match of the tournament live with Telemundo's Spanish-language
+  commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also avai
+ lable via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\
+ nNote: kickoff times reflect the official schedule published after the Dec
+ . 2025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-43@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260625T160000
+DTEND;TZID=America/Los_Angeles:20260625T180000
+SUMMARY:Japan 🇯🇵 vs Sweden 🇸🇪 - Group F
+DESCRIPTION:Match 43 of 104 - FIFA World Cup 2026 (Group F)\nVenue: AT&T St
+ adium, Arlington\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-44@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260625T160000
+DTEND;TZID=America/Los_Angeles:20260625T180000
+SUMMARY:Tunisia 🇹🇳 vs Netherlands 🇳🇱 - Group F
+DESCRIPTION:Match 44 of 104 - FIFA World Cup 2026 (Group F)\nVenue: Arrowhe
+ ad Stadium, Kansas City\n\nHow to watch in the US (3 options, incl. Spanis
+ h-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also
+  streams via the FOX Sports app or the FOX One streaming service: https://
+ www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free 
+ over-the-air + cable) - NBCUniversal's Spanish-language home of the tourna
+ ment, also streams via the Telemundo app\n3) Peacock (Spanish) - streams e
+ very match of the tournament live with Telemundo's Spanish-language commen
+ tary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available v
+ ia Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: 
+ kickoff times reflect the official schedule published after the Dec. 2025 
+ draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-39@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260625T190000
+DTEND;TZID=America/Los_Angeles:20260625T210000
+SUMMARY:Türkiye 🇹🇷 vs United States 🇺🇸 - Group D
+DESCRIPTION:Match 39 of 104 - FIFA World Cup 2026 (Group D)\nVenue: SoFi St
+ adium, Inglewood\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-40@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260625T190000
+DTEND;TZID=America/Los_Angeles:20260625T210000
+SUMMARY:Paraguay 🇵🇾 vs Australia 🇦🇺 - Group D
+DESCRIPTION:Match 40 of 104 - FIFA World Cup 2026 (Group D)\nVenue: Levi's 
+ Stadium, Santa Clara\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Levi's Stadium\, Santa Clara
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-59@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260626T120000
+DTEND;TZID=America/Los_Angeles:20260626T140000
+SUMMARY:Norway 🇳🇴 vs France 🇫🇷 - Group I
+DESCRIPTION:Match 59 of 104 - FIFA World Cup 2026 (Group I)\nVenue: Gillett
+ e Stadium, Foxborough\n\nHow to watch in the US (3 options, incl. Spanish-
+ language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also s
+ treams via the FOX Sports app or the FOX One streaming service: https://ww
+ w.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ov
+ er-the-air + cable) - NBCUniversal's Spanish-language home of the tourname
+ nt, also streams via the Telemundo app\n3) Peacock (Spanish) - streams eve
+ ry match of the tournament live with Telemundo's Spanish-language commenta
+ ry: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via
+  Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: ki
+ ckoff times reflect the official schedule published after the Dec. 2025 dr
+ aw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-60@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260626T120000
+DTEND;TZID=America/Los_Angeles:20260626T140000
+SUMMARY:Senegal 🇸🇳 vs Iraq 🇮🇶 - Group I
+DESCRIPTION:Match 60 of 104 - FIFA World Cup 2026 (Group I)\nVenue: BMO Fie
+ ld, Toronto\n\nHow to watch in the US (3 options, incl. Spanish-language c
+ overage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams via
+  the FOX Sports app or the FOX One streaming service: https://www.fox.com/
+ soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-air
+  + cable) - NBCUniversal's Spanish-language home of the tournament, also s
+ treams via the Telemundo app\n3) Peacock (Spanish) - streams every match o
+ f the tournament live with Telemundo's Spanish-language commentary: https:
+ //www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, You
+ Tube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff time
+ s reflect the official schedule published after the Dec. 2025 draw - doubl
+ e check FIFA.com closer to matchday in case of changes.
+LOCATION:BMO Field\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-55@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260626T170000
+DTEND;TZID=America/Los_Angeles:20260626T190000
+SUMMARY:Cape Verde 🇨🇻 vs Saudi Arabia 🇸🇦 - Group H
+DESCRIPTION:Match 55 of 104 - FIFA World Cup 2026 (Group H)\nVenue: NRG Sta
+ dium, Houston\n\nHow to watch in the US (3 options, incl. Spanish-language
+  coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams v
+ ia the FOX Sports app or the FOX One streaming service: https://www.fox.co
+ m/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-a
+ ir + cable) - NBCUniversal's Spanish-language home of the tournament, also
+  streams via the Telemundo app\n3) Peacock (Spanish) - streams every match
+  of the tournament live with Telemundo's Spanish-language commentary: http
+ s://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Y
+ ouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff ti
+ mes reflect the official schedule published after the Dec. 2025 draw - dou
+ ble check FIFA.com closer to matchday in case of changes.
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-56@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260626T170000
+DTEND;TZID=America/Los_Angeles:20260626T190000
+SUMMARY:Uruguay 🇺🇾 vs Spain 🇪🇸 - Group H
+DESCRIPTION:Match 56 of 104 - FIFA World Cup 2026 (Group H)\nVenue: Estadio
+  Akron, Guadalajara\n\nHow to watch in the US (3 options, incl. Spanish-la
+ nguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also str
+ eams via the FOX Sports app or the FOX One streaming service: https://www.
+ fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over
+ -the-air + cable) - NBCUniversal's Spanish-language home of the tournament
+ , also streams via the Telemundo app\n3) Peacock (Spanish) - streams every
+  match of the tournament live with Telemundo's Spanish-language commentary
+ : https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via F
+ ubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kick
+ off times reflect the official schedule published after the Dec. 2025 draw
+  - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio Akron\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-57@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260626T200000
+DTEND;TZID=America/Los_Angeles:20260626T220000
+SUMMARY:Egypt 🇪🇬 vs Iran 🇮🇷 - Group G
+DESCRIPTION:Match 57 of 104 - FIFA World Cup 2026 (Group G)\nVenue: Lumen F
+ ield, Seattle\n\nHow to watch in the US (3 options, incl. Spanish-language
+  coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams v
+ ia the FOX Sports app or the FOX One streaming service: https://www.fox.co
+ m/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-a
+ ir + cable) - NBCUniversal's Spanish-language home of the tournament, also
+  streams via the Telemundo app\n3) Peacock (Spanish) - streams every match
+  of the tournament live with Telemundo's Spanish-language commentary: http
+ s://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Y
+ ouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff ti
+ mes reflect the official schedule published after the Dec. 2025 draw - dou
+ ble check FIFA.com closer to matchday in case of changes.
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-58@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260626T200000
+DTEND;TZID=America/Los_Angeles:20260626T220000
+SUMMARY:New Zealand 🇳🇿 vs Belgium 🇧🇪 - Group G
+DESCRIPTION:Match 58 of 104 - FIFA World Cup 2026 (Group G)\nVenue: BC Plac
+ e, Vancouver\n\nHow to watch in the US (3 options, incl. Spanish-language 
+ coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams vi
+ a the FOX Sports app or the FOX One streaming service: https://www.fox.com
+ /soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the-ai
+ r + cable) - NBCUniversal's Spanish-language home of the tournament, also 
+ streams via the Telemundo app\n3) Peacock (Spanish) - streams every match 
+ of the tournament live with Telemundo's Spanish-language commentary: https
+ ://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo, Yo
+ uTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff tim
+ es reflect the official schedule published after the Dec. 2025 draw - doub
+ le check FIFA.com closer to matchday in case of changes.
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-71@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260627T140000
+DTEND;TZID=America/Los_Angeles:20260627T160000
+SUMMARY:Panama 🇵🇦 vs England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 - Group L
+DESCRIPTION:Match 71 of 104 - FIFA World Cup 2026 (Group L)\nVenue: MetLife
+  Stadium, East Rutherford\n\nHow to watch in the US (3 options, incl. Span
+ ish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - al
+ so streams via the FOX Sports app or the FOX One streaming service: https:
+ //www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, fre
+ e over-the-air + cable) - NBCUniversal's Spanish-language home of the tour
+ nament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams
+  every match of the tournament live with Telemundo's Spanish-language comm
+ entary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available
+  via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote
+ : kickoff times reflect the official schedule published after the Dec. 202
+ 5 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-72@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260627T140000
+DTEND;TZID=America/Los_Angeles:20260627T160000
+SUMMARY:Croatia 🇭🇷 vs Ghana 🇬🇭 - Group L
+DESCRIPTION:Match 72 of 104 - FIFA World Cup 2026 (Group L)\nVenue: Lincoln
+  Financial Field, Philadelphia\n\nHow to watch in the US (3 options, incl.
+  Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable)
+  - also streams via the FOX Sports app or the FOX One streaming service: h
+ ttps://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish
+ , free over-the-air + cable) - NBCUniversal's Spanish-language home of the
+  tournament, also streams via the Telemundo app\n3) Peacock (Spanish) - st
+ reams every match of the tournament live with Telemundo's Spanish-language
+  commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also avai
+ lable via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\
+ nNote: kickoff times reflect the official schedule published after the Dec
+ . 2025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-65@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260627T163000
+DTEND;TZID=America/Los_Angeles:20260627T183000
+SUMMARY:Colombia 🇨🇴 vs Portugal 🇵🇹 - Group K
+DESCRIPTION:Match 65 of 104 - FIFA World Cup 2026 (Group K)\nVenue: Hard Ro
+ ck Stadium, Miami Gardens\n\nHow to watch in the US (3 options, incl. Span
+ ish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - al
+ so streams via the FOX Sports app or the FOX One streaming service: https:
+ //www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, fre
+ e over-the-air + cable) - NBCUniversal's Spanish-language home of the tour
+ nament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams
+  every match of the tournament live with Telemundo's Spanish-language comm
+ entary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available
+  via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote
+ : kickoff times reflect the official schedule published after the Dec. 202
+ 5 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-66@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260627T163000
+DTEND;TZID=America/Los_Angeles:20260627T183000
+SUMMARY:DR Congo 🇨🇩 vs Uzbekistan 🇺🇿 - Group K
+DESCRIPTION:Match 66 of 104 - FIFA World Cup 2026 (Group K)\nVenue: Mercede
+ s-Benz Stadium, Atlanta\n\nHow to watch in the US (3 options, incl. Spanis
+ h-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also
+  streams via the FOX Sports app or the FOX One streaming service: https://
+ www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free 
+ over-the-air + cable) - NBCUniversal's Spanish-language home of the tourna
+ ment, also streams via the Telemundo app\n3) Peacock (Spanish) - streams e
+ very match of the tournament live with Telemundo's Spanish-language commen
+ tary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available v
+ ia Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: 
+ kickoff times reflect the official schedule published after the Dec. 2025 
+ draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-63@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260627T190000
+DTEND;TZID=America/Los_Angeles:20260627T210000
+SUMMARY:Algeria 🇩🇿 vs Austria 🇦🇹 - Group J
+DESCRIPTION:Match 63 of 104 - FIFA World Cup 2026 (Group J)\nVenue: Arrowhe
+ ad Stadium, Kansas City\n\nHow to watch in the US (3 options, incl. Spanis
+ h-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also
+  streams via the FOX Sports app or the FOX One streaming service: https://
+ www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free 
+ over-the-air + cable) - NBCUniversal's Spanish-language home of the tourna
+ ment, also streams via the Telemundo app\n3) Peacock (Spanish) - streams e
+ very match of the tournament live with Telemundo's Spanish-language commen
+ tary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available v
+ ia Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: 
+ kickoff times reflect the official schedule published after the Dec. 2025 
+ draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-64@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260627T190000
+DTEND;TZID=America/Los_Angeles:20260627T210000
+SUMMARY:Jordan 🇯🇴 vs Argentina 🇦🇷 - Group J
+DESCRIPTION:Match 64 of 104 - FIFA World Cup 2026 (Group J)\nVenue: AT&T St
+ adium, Arlington\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-73@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260628T120000
+DTEND;TZID=America/Los_Angeles:20260628T140000
+SUMMARY:Runner-up Group A vs Runner-up Group B - Round of 32
+DESCRIPTION:Match 73 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: SoF
+ i Stadium, Inglewood\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-76@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260629T100000
+DTEND;TZID=America/Los_Angeles:20260629T120000
+SUMMARY:Winner Group C vs Runner-up Group F - Round of 32
+DESCRIPTION:Match 76 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: NRG
+  Stadium, Houston\n\nHow to watch in the US (3 options, incl. Spanish-lang
+ uage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also strea
+ ms via the FOX Sports app or the FOX One streaming service: https://www.fo
+ x.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-t
+ he-air + cable) - NBCUniversal's Spanish-language home of the tournament, 
+ also streams via the Telemundo app\n3) Peacock (Spanish) - streams every m
+ atch of the tournament live with Telemundo's Spanish-language commentary: 
+ https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fub
+ o, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickof
+ f times reflect the official schedule published after the Dec. 2025 draw -
+  double check FIFA.com closer to matchday in case of changes.
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-74@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260629T133000
+DTEND;TZID=America/Los_Angeles:20260629T153000
+SUMMARY:Winner Group E vs 3rd Place Group A/B/C/D/F - Round of 32
+DESCRIPTION:Match 74 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: Gil
+ lette Stadium, Foxborough\n\nHow to watch in the US (3 options, incl. Span
+ ish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - al
+ so streams via the FOX Sports app or the FOX One streaming service: https:
+ //www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, fre
+ e over-the-air + cable) - NBCUniversal's Spanish-language home of the tour
+ nament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams
+  every match of the tournament live with Telemundo's Spanish-language comm
+ entary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available
+  via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote
+ : kickoff times reflect the official schedule published after the Dec. 202
+ 5 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-75@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260629T180000
+DTEND;TZID=America/Los_Angeles:20260629T200000
+SUMMARY:Winner Group F vs Runner-up Group C - Round of 32
+DESCRIPTION:Match 75 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: Est
+ adio BBVA, Monterrey\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio BBVA\, Monterrey
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-78@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260630T100000
+DTEND;TZID=America/Los_Angeles:20260630T120000
+SUMMARY:Runner-up Group E vs Runner-up Group I - Round of 32
+DESCRIPTION:Match 78 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: AT&
+ T Stadium, Arlington\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-77@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260630T140000
+DTEND;TZID=America/Los_Angeles:20260630T160000
+SUMMARY:Winner Group I vs 3rd Place Group C/D/F/G/H - Round of 32
+DESCRIPTION:Match 77 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: Met
+ Life Stadium, East Rutherford\n\nHow to watch in the US (3 options, incl. 
+ Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) 
+ - also streams via the FOX Sports app or the FOX One streaming service: ht
+ tps://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish,
+  free over-the-air + cable) - NBCUniversal's Spanish-language home of the 
+ tournament, also streams via the Telemundo app\n3) Peacock (Spanish) - str
+ eams every match of the tournament live with Telemundo's Spanish-language 
+ commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also avail
+ able via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\n
+ Note: kickoff times reflect the official schedule published after the Dec.
+  2025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-79@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260630T180000
+DTEND;TZID=America/Los_Angeles:20260630T200000
+SUMMARY:Winner Group A vs 3rd Place Group C/E/F/H/I - Round of 32
+DESCRIPTION:Match 79 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: Est
+ adio Azteca, Mexico City\n\nHow to watch in the US (3 options, incl. Spani
+ sh-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - als
+ o streams via the FOX Sports app or the FOX One streaming service: https:/
+ /www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free
+  over-the-air + cable) - NBCUniversal's Spanish-language home of the tourn
+ ament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams 
+ every match of the tournament live with Telemundo's Spanish-language comme
+ ntary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available 
+ via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote:
+  kickoff times reflect the official schedule published after the Dec. 2025
+  draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-80@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260701T090000
+DTEND;TZID=America/Los_Angeles:20260701T110000
+SUMMARY:Winner Group L vs 3rd Place Group E/H/I/J/K - Round of 32
+DESCRIPTION:Match 80 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: Mer
+ cedes-Benz Stadium, Atlanta\n\nHow to watch in the US (3 options, incl. Sp
+ anish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - 
+ also streams via the FOX Sports app or the FOX One streaming service: http
+ s://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, f
+ ree over-the-air + cable) - NBCUniversal's Spanish-language home of the to
+ urnament, also streams via the Telemundo app\n3) Peacock (Spanish) - strea
+ ms every match of the tournament live with Telemundo's Spanish-language co
+ mmentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also availab
+ le via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNo
+ te: kickoff times reflect the official schedule published after the Dec. 2
+ 025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-82@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260701T130000
+DTEND;TZID=America/Los_Angeles:20260701T150000
+SUMMARY:Winner Group G vs 3rd Place Group A/E/H/I/J - Round of 32
+DESCRIPTION:Match 82 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: Lum
+ en Field, Seattle\n\nHow to watch in the US (3 options, incl. Spanish-lang
+ uage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also strea
+ ms via the FOX Sports app or the FOX One streaming service: https://www.fo
+ x.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-t
+ he-air + cable) - NBCUniversal's Spanish-language home of the tournament, 
+ also streams via the Telemundo app\n3) Peacock (Spanish) - streams every m
+ atch of the tournament live with Telemundo's Spanish-language commentary: 
+ https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fub
+ o, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickof
+ f times reflect the official schedule published after the Dec. 2025 draw -
+  double check FIFA.com closer to matchday in case of changes.
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-81@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260701T170000
+DTEND;TZID=America/Los_Angeles:20260701T190000
+SUMMARY:Winner Group D vs 3rd Place Group B/E/F/I/J - Round of 32
+DESCRIPTION:Match 81 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: Lev
+ i's Stadium, Santa Clara\n\nHow to watch in the US (3 options, incl. Spani
+ sh-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - als
+ o streams via the FOX Sports app or the FOX One streaming service: https:/
+ /www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free
+  over-the-air + cable) - NBCUniversal's Spanish-language home of the tourn
+ ament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams 
+ every match of the tournament live with Telemundo's Spanish-language comme
+ ntary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available 
+ via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote:
+  kickoff times reflect the official schedule published after the Dec. 2025
+  draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Levi's Stadium\, Santa Clara
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-84@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260702T120000
+DTEND;TZID=America/Los_Angeles:20260702T140000
+SUMMARY:Winner Group H vs Runner-up Group J - Round of 32
+DESCRIPTION:Match 84 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: SoF
+ i Stadium, Inglewood\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-83@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260702T160000
+DTEND;TZID=America/Los_Angeles:20260702T180000
+SUMMARY:Runner-up Group K vs Runner-up Group L - Round of 32
+DESCRIPTION:Match 83 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: BMO
+  Field, Toronto\n\nHow to watch in the US (3 options, incl. Spanish-langua
+ ge coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also streams
+  via the FOX Sports app or the FOX One streaming service: https://www.fox.
+ com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-the
+ -air + cable) - NBCUniversal's Spanish-language home of the tournament, al
+ so streams via the Telemundo app\n3) Peacock (Spanish) - streams every mat
+ ch of the tournament live with Telemundo's Spanish-language commentary: ht
+ tps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo,
+  YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff 
+ times reflect the official schedule published after the Dec. 2025 draw - d
+ ouble check FIFA.com closer to matchday in case of changes.
+LOCATION:BMO Field\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-85@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260702T200000
+DTEND;TZID=America/Los_Angeles:20260702T220000
+SUMMARY:Winner Group B vs 3rd Place Group E/F/G/I/J - Round of 32
+DESCRIPTION:Match 85 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: BC 
+ Place, Vancouver\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-88@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260703T110000
+DTEND;TZID=America/Los_Angeles:20260703T130000
+SUMMARY:Runner-up Group D vs Runner-up Group G - Round of 32
+DESCRIPTION:Match 88 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: AT&
+ T Stadium, Arlington\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-86@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260703T150000
+DTEND;TZID=America/Los_Angeles:20260703T170000
+SUMMARY:Winner Group J vs Runner-up Group H - Round of 32
+DESCRIPTION:Match 86 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: Har
+ d Rock Stadium, Miami Gardens\n\nHow to watch in the US (3 options, incl. 
+ Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) 
+ - also streams via the FOX Sports app or the FOX One streaming service: ht
+ tps://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish,
+  free over-the-air + cable) - NBCUniversal's Spanish-language home of the 
+ tournament, also streams via the Telemundo app\n3) Peacock (Spanish) - str
+ eams every match of the tournament live with Telemundo's Spanish-language 
+ commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also avail
+ able via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\n
+ Note: kickoff times reflect the official schedule published after the Dec.
+  2025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-87@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260703T183000
+DTEND;TZID=America/Los_Angeles:20260703T203000
+SUMMARY:Winner Group K vs 3rd Place Group D/E/I/J/L - Round of 32
+DESCRIPTION:Match 87 of 104 - FIFA World Cup 2026 (Round of 32)\nVenue: Arr
+ owhead Stadium, Kansas City\n\nHow to watch in the US (3 options, incl. Sp
+ anish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - 
+ also streams via the FOX Sports app or the FOX One streaming service: http
+ s://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, f
+ ree over-the-air + cable) - NBCUniversal's Spanish-language home of the to
+ urnament, also streams via the Telemundo app\n3) Peacock (Spanish) - strea
+ ms every match of the tournament live with Telemundo's Spanish-language co
+ mmentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also availab
+ le via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNo
+ te: kickoff times reflect the official schedule published after the Dec. 2
+ 025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-90@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260704T100000
+DTEND;TZID=America/Los_Angeles:20260704T120000
+SUMMARY:Winner Match 73 vs Winner Match 75 - Round of 16
+DESCRIPTION:Match 90 of 104 - FIFA World Cup 2026 (Round of 16)\nVenue: NRG
+  Stadium, Houston\n\nHow to watch in the US (3 options, incl. Spanish-lang
+ uage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also strea
+ ms via the FOX Sports app or the FOX One streaming service: https://www.fo
+ x.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-t
+ he-air + cable) - NBCUniversal's Spanish-language home of the tournament, 
+ also streams via the Telemundo app\n3) Peacock (Spanish) - streams every m
+ atch of the tournament live with Telemundo's Spanish-language commentary: 
+ https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fub
+ o, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickof
+ f times reflect the official schedule published after the Dec. 2025 draw -
+  double check FIFA.com closer to matchday in case of changes.
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-89@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260704T140000
+DTEND;TZID=America/Los_Angeles:20260704T160000
+SUMMARY:Winner Match 74 vs Winner Match 77 - Round of 16
+DESCRIPTION:Match 89 of 104 - FIFA World Cup 2026 (Round of 16)\nVenue: Lin
+ coln Financial Field, Philadelphia\n\nHow to watch in the US (3 options, i
+ ncl. Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + ca
+ ble) - also streams via the FOX Sports app or the FOX One streaming servic
+ e: https://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spa
+ nish, free over-the-air + cable) - NBCUniversal's Spanish-language home of
+  the tournament, also streams via the Telemundo app\n3) Peacock (Spanish) 
+ - streams every match of the tournament live with Telemundo's Spanish-lang
+ uage commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also 
+ available via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Strea
+ m.)\nNote: kickoff times reflect the official schedule published after the
+  Dec. 2025 draw - double check FIFA.com closer to matchday in case of chan
+ ges.
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-91@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260705T130000
+DTEND;TZID=America/Los_Angeles:20260705T150000
+SUMMARY:Winner Match 76 vs Winner Match 78 - Round of 16
+DESCRIPTION:Match 91 of 104 - FIFA World Cup 2026 (Round of 16)\nVenue: Met
+ Life Stadium, East Rutherford\n\nHow to watch in the US (3 options, incl. 
+ Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) 
+ - also streams via the FOX Sports app or the FOX One streaming service: ht
+ tps://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish,
+  free over-the-air + cable) - NBCUniversal's Spanish-language home of the 
+ tournament, also streams via the Telemundo app\n3) Peacock (Spanish) - str
+ eams every match of the tournament live with Telemundo's Spanish-language 
+ commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also avail
+ able via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\n
+ Note: kickoff times reflect the official schedule published after the Dec.
+  2025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-92@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260705T170000
+DTEND;TZID=America/Los_Angeles:20260705T190000
+SUMMARY:Winner Match 79 vs Winner Match 80 - Round of 16
+DESCRIPTION:Match 92 of 104 - FIFA World Cup 2026 (Round of 16)\nVenue: Est
+ adio Azteca, Mexico City\n\nHow to watch in the US (3 options, incl. Spani
+ sh-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - als
+ o streams via the FOX Sports app or the FOX One streaming service: https:/
+ /www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free
+  over-the-air + cable) - NBCUniversal's Spanish-language home of the tourn
+ ament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams 
+ every match of the tournament live with Telemundo's Spanish-language comme
+ ntary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available 
+ via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote:
+  kickoff times reflect the official schedule published after the Dec. 2025
+  draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-93@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260706T120000
+DTEND;TZID=America/Los_Angeles:20260706T140000
+SUMMARY:Winner Match 83 vs Winner Match 84 - Round of 16
+DESCRIPTION:Match 93 of 104 - FIFA World Cup 2026 (Round of 16)\nVenue: AT&
+ T Stadium, Arlington\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-94@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260706T170000
+DTEND;TZID=America/Los_Angeles:20260706T190000
+SUMMARY:Winner Match 81 vs Winner Match 82 - Round of 16
+DESCRIPTION:Match 94 of 104 - FIFA World Cup 2026 (Round of 16)\nVenue: Lum
+ en Field, Seattle\n\nHow to watch in the US (3 options, incl. Spanish-lang
+ uage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also strea
+ ms via the FOX Sports app or the FOX One streaming service: https://www.fo
+ x.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-t
+ he-air + cable) - NBCUniversal's Spanish-language home of the tournament, 
+ also streams via the Telemundo app\n3) Peacock (Spanish) - streams every m
+ atch of the tournament live with Telemundo's Spanish-language commentary: 
+ https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fub
+ o, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickof
+ f times reflect the official schedule published after the Dec. 2025 draw -
+  double check FIFA.com closer to matchday in case of changes.
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-95@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260707T090000
+DTEND;TZID=America/Los_Angeles:20260707T110000
+SUMMARY:Winner Match 86 vs Winner Match 88 - Round of 16
+DESCRIPTION:Match 95 of 104 - FIFA World Cup 2026 (Round of 16)\nVenue: Mer
+ cedes-Benz Stadium, Atlanta\n\nHow to watch in the US (3 options, incl. Sp
+ anish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - 
+ also streams via the FOX Sports app or the FOX One streaming service: http
+ s://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, f
+ ree over-the-air + cable) - NBCUniversal's Spanish-language home of the to
+ urnament, also streams via the Telemundo app\n3) Peacock (Spanish) - strea
+ ms every match of the tournament live with Telemundo's Spanish-language co
+ mmentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also availab
+ le via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNo
+ te: kickoff times reflect the official schedule published after the Dec. 2
+ 025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-96@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260707T130000
+DTEND;TZID=America/Los_Angeles:20260707T150000
+SUMMARY:Winner Match 85 vs Winner Match 87 - Round of 16
+DESCRIPTION:Match 96 of 104 - FIFA World Cup 2026 (Round of 16)\nVenue: BC 
+ Place, Vancouver\n\nHow to watch in the US (3 options, incl. Spanish-langu
+ age coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also stream
+ s via the FOX Sports app or the FOX One streaming service: https://www.fox
+ .com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free over-th
+ e-air + cable) - NBCUniversal's Spanish-language home of the tournament, a
+ lso streams via the Telemundo app\n3) Peacock (Spanish) - streams every ma
+ tch of the tournament live with Telemundo's Spanish-language commentary: h
+ ttps://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via Fubo
+ , YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kickoff
+  times reflect the official schedule published after the Dec. 2025 draw - 
+ double check FIFA.com closer to matchday in case of changes.
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-97@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260709T130000
+DTEND;TZID=America/Los_Angeles:20260709T150000
+SUMMARY:Winner Match 89 vs Winner Match 90 - Quarterfinals
+DESCRIPTION:Match 97 of 104 - FIFA World Cup 2026 (Quarterfinals)\nVenue: G
+ illette Stadium, Foxborough\n\nHow to watch in the US (3 options, incl. Sp
+ anish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - 
+ also streams via the FOX Sports app or the FOX One streaming service: http
+ s://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, f
+ ree over-the-air + cable) - NBCUniversal's Spanish-language home of the to
+ urnament, also streams via the Telemundo app\n3) Peacock (Spanish) - strea
+ ms every match of the tournament live with Telemundo's Spanish-language co
+ mmentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also availab
+ le via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNo
+ te: kickoff times reflect the official schedule published after the Dec. 2
+ 025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-98@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260710T120000
+DTEND;TZID=America/Los_Angeles:20260710T140000
+SUMMARY:Winner Match 93 vs Winner Match 94 - Quarterfinals
+DESCRIPTION:Match 98 of 104 - FIFA World Cup 2026 (Quarterfinals)\nVenue: S
+ oFi Stadium, Inglewood\n\nHow to watch in the US (3 options, incl. Spanish
+ -language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also 
+ streams via the FOX Sports app or the FOX One streaming service: https://w
+ ww.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free o
+ ver-the-air + cable) - NBCUniversal's Spanish-language home of the tournam
+ ent, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ev
+ ery match of the tournament live with Telemundo's Spanish-language comment
+ ary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available vi
+ a Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: k
+ ickoff times reflect the official schedule published after the Dec. 2025 d
+ raw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-99@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260711T140000
+DTEND;TZID=America/Los_Angeles:20260711T160000
+SUMMARY:Winner Match 91 vs Winner Match 92 - Quarterfinals
+DESCRIPTION:Match 99 of 104 - FIFA World Cup 2026 (Quarterfinals)\nVenue: H
+ ard Rock Stadium, Miami Gardens\n\nHow to watch in the US (3 options, incl
+ . Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable
+ ) - also streams via the FOX Sports app or the FOX One streaming service: 
+ https://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanis
+ h, free over-the-air + cable) - NBCUniversal's Spanish-language home of th
+ e tournament, also streams via the Telemundo app\n3) Peacock (Spanish) - s
+ treams every match of the tournament live with Telemundo's Spanish-languag
+ e commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also ava
+ ilable via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)
+ \nNote: kickoff times reflect the official schedule published after the De
+ c. 2025 draw - double check FIFA.com closer to matchday in case of changes
+ .
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-100@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260711T180000
+DTEND;TZID=America/Los_Angeles:20260711T200000
+SUMMARY:Winner Match 95 vs Winner Match 96 - Quarterfinals
+DESCRIPTION:Match 100 of 104 - FIFA World Cup 2026 (Quarterfinals)\nVenue: 
+ Arrowhead Stadium, Kansas City\n\nHow to watch in the US (3 options, incl.
+  Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable)
+  - also streams via the FOX Sports app or the FOX One streaming service: h
+ ttps://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish
+ , free over-the-air + cable) - NBCUniversal's Spanish-language home of the
+  tournament, also streams via the Telemundo app\n3) Peacock (Spanish) - st
+ reams every match of the tournament live with Telemundo's Spanish-language
+  commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also avai
+ lable via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\
+ nNote: kickoff times reflect the official schedule published after the Dec
+ . 2025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-101@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260714T120000
+DTEND;TZID=America/Los_Angeles:20260714T140000
+SUMMARY:Winner Match 97 vs Winner Match 98 - Semifinals
+DESCRIPTION:Match 101 of 104 - FIFA World Cup 2026 (Semifinals)\nVenue: AT&
+ T Stadium, Arlington\n\nHow to watch in the US (3 options, incl. Spanish-l
+ anguage coverage):\n1) FOX / FS1 (English, over-the-air + cable) - also st
+ reams via the FOX Sports app or the FOX One streaming service: https://www
+ .fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free ove
+ r-the-air + cable) - NBCUniversal's Spanish-language home of the tournamen
+ t, also streams via the Telemundo app\n3) Peacock (Spanish) - streams ever
+ y match of the tournament live with Telemundo's Spanish-language commentar
+ y: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available via 
+ Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote: kic
+ koff times reflect the official schedule published after the Dec. 2025 dra
+ w - double check FIFA.com closer to matchday in case of changes.
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-102@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260715T120000
+DTEND;TZID=America/Los_Angeles:20260715T140000
+SUMMARY:Winner Match 99 vs Winner Match 100 - Semifinals
+DESCRIPTION:Match 102 of 104 - FIFA World Cup 2026 (Semifinals)\nVenue: Mer
+ cedes-Benz Stadium, Atlanta\n\nHow to watch in the US (3 options, incl. Sp
+ anish-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - 
+ also streams via the FOX Sports app or the FOX One streaming service: http
+ s://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, f
+ ree over-the-air + cable) - NBCUniversal's Spanish-language home of the to
+ urnament, also streams via the Telemundo app\n3) Peacock (Spanish) - strea
+ ms every match of the tournament live with Telemundo's Spanish-language co
+ mmentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also availab
+ le via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNo
+ te: kickoff times reflect the official schedule published after the Dec. 2
+ 025 draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-103@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260718T140000
+DTEND;TZID=America/Los_Angeles:20260718T160000
+SUMMARY:Loser Match 101 vs Loser Match 102 - Third Place Match
+DESCRIPTION:Match 103 of 104 - FIFA World Cup 2026 (Third Place Match)\nVen
+ ue: Hard Rock Stadium, Miami Gardens\n\nHow to watch in the US (3 options,
+  incl. Spanish-language coverage):\n1) FOX / FS1 (English, over-the-air + 
+ cable) - also streams via the FOX Sports app or the FOX One streaming serv
+ ice: https://www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (S
+ panish, free over-the-air + cable) - NBCUniversal's Spanish-language home 
+ of the tournament, also streams via the Telemundo app\n3) Peacock (Spanish
+ ) - streams every match of the tournament live with Telemundo's Spanish-la
+ nguage commentary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are als
+ o available via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Str
+ eam.)\nNote: kickoff times reflect the official schedule published after t
+ he Dec. 2025 draw - double check FIFA.com closer to matchday in case of ch
+ anges.
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-match-104@blateroid
+DTSTAMP:20260608T203402Z
+DTSTART;TZID=America/Los_Angeles:20260719T120000
+DTEND;TZID=America/Los_Angeles:20260719T140000
+SUMMARY:Winner Match 101 vs Winner Match 102 - Final
+DESCRIPTION:Match 104 of 104 - FIFA World Cup 2026 (Final)\nVenue: MetLife 
+ Stadium, East Rutherford\n\nHow to watch in the US (3 options, incl. Spani
+ sh-language coverage):\n1) FOX / FS1 (English, over-the-air + cable) - als
+ o streams via the FOX Sports app or the FOX One streaming service: https:/
+ /www.fox.com/soccer/fifa-world-cup\n2) Telemundo / Universo (Spanish, free
+  over-the-air + cable) - NBCUniversal's Spanish-language home of the tourn
+ ament, also streams via the Telemundo app\n3) Peacock (Spanish) - streams 
+ every match of the tournament live with Telemundo's Spanish-language comme
+ ntary: https://www.peacocktv.com\n(Alt.: FOX/FS1 feeds are also available 
+ via Fubo, YouTube TV, Hulu + Live TV, Sling TV and DirecTV Stream.)\nNote:
+  kickoff times reflect the official schedule published after the Dec. 2025
+  draw - double check FIFA.com closer to matchday in case of changes.
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+END:VCALENDAR
