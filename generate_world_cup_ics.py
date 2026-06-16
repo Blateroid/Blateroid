@@ -113,7 +113,7 @@ MATCHES = [
     (6, "2026-06-13", "18:00", "MetLife Stadium", "East Rutherford", "Group C", "Brazil", "Morocco", False),
     (7, "2026-06-13", "21:00", "Gillette Stadium", "Foxborough", "Group C", "Haiti", "Scotland", False),
     (15, "2026-06-19", "18:00", "Gillette Stadium", "Foxborough", "Group C", "Scotland", "Morocco", False),
-    (16, "2026-06-19", "20:30", "Lincoln Financial Field", "Philadelphia", "Group C", "Brazil", "Haiti", False),
+    (16, "2026-06-19", "21:00", "Lincoln Financial Field", "Philadelphia", "Group C", "Brazil", "Haiti", False),
     (37, "2026-06-24", "18:00", "Hard Rock Stadium", "Miami Gardens", "Group C", "Scotland", "Brazil", False),
     (38, "2026-06-24", "18:00", "Mercedes-Benz Stadium", "Atlanta", "Group C", "Morocco", "Haiti", False),
 
@@ -142,15 +142,15 @@ MATCHES = [
     (44, "2026-06-25", "19:00", "Arrowhead Stadium", "Kansas City", "Group F", "Tunisia", "Netherlands", False),
 
     # Group G
-    (27, "2026-06-15", "18:00", "Lumen Field", "Seattle", "Group G", "Belgium", "Egypt", False),
-    (29, "2026-06-16", "00:00", "SoFi Stadium", "Inglewood", "Group G", "Iran", "New Zealand", False),
+    (27, "2026-06-15", "15:00", "Lumen Field", "Seattle", "Group G", "Belgium", "Egypt", False),
+    (29, "2026-06-15", "21:00", "SoFi Stadium", "Inglewood", "Group G", "Iran", "New Zealand", False),
     (47, "2026-06-21", "15:00", "SoFi Stadium", "Inglewood", "Group G", "Belgium", "Iran", False),
     (48, "2026-06-21", "21:00", "BC Place", "Vancouver", "Group G", "New Zealand", "Egypt", False),
     (57, "2026-06-26", "23:00", "Lumen Field", "Seattle", "Group G", "Egypt", "Iran", False),
     (58, "2026-06-26", "23:00", "BC Place", "Vancouver", "Group G", "New Zealand", "Belgium", False),
 
     # Group H
-    (25, "2026-06-15", "13:00", "Mercedes-Benz Stadium", "Atlanta", "Group H", "Spain", "Cape Verde", False),
+    (25, "2026-06-15", "12:00", "Mercedes-Benz Stadium", "Atlanta", "Group H", "Spain", "Cape Verde", False),
     (26, "2026-06-15", "18:00", "Hard Rock Stadium", "Miami Gardens", "Group H", "Saudi Arabia", "Uruguay", False),
     (45, "2026-06-21", "12:00", "Mercedes-Benz Stadium", "Atlanta", "Group H", "Spain", "Saudi Arabia", False),
     (46, "2026-06-21", "18:00", "Hard Rock Stadium", "Miami Gardens", "Group H", "Uruguay", "Cape Verde", False),
