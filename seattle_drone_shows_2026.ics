@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Blateroid//Seattle World Cup Drone Shows 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seattle World Cup 2026 — Drone Scoreboard Shows
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:wc2026-seattle-drone-show-1@blateroid
+DTSTAMP:20260616T062129Z
+DTSTART;TZID=America/Los_Angeles:20260615T220000
+DTEND;TZID=America/Los_Angeles:20260615T221500
+SUMMARY:Belgium 🇧🇪 vs Egypt 🇪🇬 — Scoreboard Drone Show (Group
+  G)
+DESCRIPTION:Following Match 27: Belgium vs Egypt at Lumen Field (kickoff 12
+ :00 PM PT). Drones display the final score and team flags above the Space 
+ Needle.\n\n🚁 FREE drone scoreboard show above the Space Needle at Seatt
+ le Center — hundreds of drones will light up the sky displaying the fina
+ l score and both teams' flags from tonight's World Cup match at Lumen Fiel
+ d.\n\nDuration: ~12 minutes\nBest viewing: Fisher Pavilion or Internationa
+ l Fountain at Seattle Center\nAddress: 305 Harrison St, Seattle, WA 98109\
+ nAdmission: FREE & open to the public\n\nOrganized by Visit Seattle | visi
+ tseattle.org/sea26/drone-shows/
+LOCATION:Space Needle / Seattle Center\, 305 Harrison St\, Seattle\, WA 981
+ 09
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-seattle-drone-show-2@blateroid
+DTSTAMP:20260616T062129Z
+DTSTART;TZID=America/Los_Angeles:20260619T220000
+DTEND;TZID=America/Los_Angeles:20260619T221500
+SUMMARY:United States 🇺🇸 vs Australia 🇦🇺 — Scoreboard Drone S
+ how (Group D) (time approx — confirm at visitseattle.org/sea26/drone-sho
+ ws/)
+DESCRIPTION:Following Match 17: USA vs Australia at Lumen Field (kickoff 12
+ :00 PM PT). Drones display the final score and team flags above the Space 
+ Needle. Note: exact show time not yet officially confirmed — check visit
+ seattle.org/sea26/drone-shows/ for updates.\n\n🚁 FREE drone scoreboard 
+ show above the Space Needle at Seattle Center — hundreds of drones will 
+ light up the sky displaying the final score and both teams' flags from ton
+ ight's World Cup match at Lumen Field.\n\nDuration: ~12 minutes\nBest view
+ ing: Fisher Pavilion or International Fountain at Seattle Center\nAddress:
+  305 Harrison St, Seattle, WA 98109\nAdmission: FREE & open to the public\
+ n\nOrganized by Visit Seattle | visitseattle.org/sea26/drone-shows/
+LOCATION:Space Needle / Seattle Center\, 305 Harrison St\, Seattle\, WA 981
+ 09
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-seattle-drone-show-3@blateroid
+DTSTAMP:20260616T062129Z
+DTSTART;TZID=America/Los_Angeles:20260624T220000
+DTEND;TZID=America/Los_Angeles:20260624T221500
+SUMMARY:Bosnia and Herzegovina 🇧🇦 vs Qatar 🇶🇦 — Scoreboard Dr
+ one Show (Group B)
+DESCRIPTION:Following Match 36: Bosnia and Herzegovina vs Qatar at Lumen Fi
+ eld (kickoff 12:00 PM PT). Drones display the final score and team flags a
+ bove the Space Needle.\n\n🚁 FREE drone scoreboard show above the Space 
+ Needle at Seattle Center — hundreds of drones will light up the sky disp
+ laying the final score and both teams' flags from tonight's World Cup matc
+ h at Lumen Field.\n\nDuration: ~12 minutes\nBest viewing: Fisher Pavilion 
+ or International Fountain at Seattle Center\nAddress: 305 Harrison St, Sea
+ ttle, WA 98109\nAdmission: FREE & open to the public\n\nOrganized by Visit
+  Seattle | visitseattle.org/sea26/drone-shows/
+LOCATION:Space Needle / Seattle Center\, 305 Harrison St\, Seattle\, WA 981
+ 09
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-seattle-drone-show-4@blateroid
+DTSTAMP:20260616T062129Z
+DTSTART;TZID=America/Los_Angeles:20260626T230000
+DTEND;TZID=America/Los_Angeles:20260626T231500
+SUMMARY:Egypt 🇪🇬 vs Iran 🇮🇷 — Scoreboard Drone Show (Group G)
+DESCRIPTION:Following Match 57: Egypt vs Iran at Lumen Field (kickoff 8:00 
+ PM PT). Drones display the final score and team flags above the Space Need
+ le. Show scheduled after 11 PM PT to allow match + extra time to conclude.
+ \n\n🚁 FREE drone scoreboard show above the Space Needle at Seattle Cent
+ er — hundreds of drones will light up the sky displaying the final score
+  and both teams' flags from tonight's World Cup match at Lumen Field.\n\nD
+ uration: ~12 minutes\nBest viewing: Fisher Pavilion or International Fount
+ ain at Seattle Center\nAddress: 305 Harrison St, Seattle, WA 98109\nAdmiss
+ ion: FREE & open to the public\n\nOrganized by Visit Seattle | visitseattl
+ e.org/sea26/drone-shows/
+LOCATION:Space Needle / Seattle Center\, 305 Harrison St\, Seattle\, WA 981
+ 09
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-seattle-drone-show-5@blateroid
+DTSTAMP:20260616T062129Z
+DTSTART;TZID=America/Los_Angeles:20260701T233000
+DTEND;TZID=America/Los_Angeles:20260701T234500
+SUMMARY:Round of 32 (Match 82) — Scoreboard Drone Show
+DESCRIPTION:Following Match 82: Winner Group G vs Best 3rd Place (Group A/E
+ /H/I/J) at Lumen Field (kickoff 1:00 PM PT). Drones display the final scor
+ e and team flags above the Space Needle.\n\n🚁 FREE drone scoreboard sho
+ w above the Space Needle at Seattle Center — hundreds of drones will lig
+ ht up the sky displaying the final score and both teams' flags from tonigh
+ t's World Cup match at Lumen Field.\n\nDuration: ~12 minutes\nBest viewing
+ : Fisher Pavilion or International Fountain at Seattle Center\nAddress: 30
+ 5 Harrison St, Seattle, WA 98109\nAdmission: FREE & open to the public\n\n
+ Organized by Visit Seattle | visitseattle.org/sea26/drone-shows/
+LOCATION:Space Needle / Seattle Center\, 305 Harrison St\, Seattle\, WA 981
+ 09
+END:VEVENT
+BEGIN:VEVENT
+UID:wc2026-seattle-drone-show-6@blateroid
+DTSTAMP:20260616T062129Z
+DTSTART;TZID=America/Los_Angeles:20260706T220000
+DTEND;TZID=America/Los_Angeles:20260706T221500
+SUMMARY:Round of 16 (Match 94) — Scoreboard Drone Show (time approx — c
+ onfirm at visitseattle.org/sea26/drone-shows/)
+DESCRIPTION:Following Match 94: Winner Match 81 vs Winner Match 82 at Lumen
+  Field (kickoff 5:00 PM PT). Drones display the final score and team flags
+  above the Space Needle. Note: exact show time not yet officially confirme
+ d — check visitseattle.org/sea26/drone-shows/ for updates.\n\n🚁 FREE 
+ drone scoreboard show above the Space Needle at Seattle Center — hundred
+ s of drones will light up the sky displaying the final score and both team
+ s' flags from tonight's World Cup match at Lumen Field.\n\nDuration: ~12 m
+ inutes\nBest viewing: Fisher Pavilion or International Fountain at Seattle
+  Center\nAddress: 305 Harrison St, Seattle, WA 98109\nAdmission: FREE & op
+ en to the public\n\nOrganized by Visit Seattle | visitseattle.org/sea26/dr
+ one-shows/
+LOCATION:Space Needle / Seattle Center\, 305 Harrison St\, Seattle\, WA 981
+ 09
+END:VEVENT
+END:VCALENDAR
